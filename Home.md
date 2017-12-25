@@ -7,13 +7,19 @@ Sample 1:
 public void sample(int a, int b)
 {
 
-	if(a>0) {
-		a++;
-	}
-	else {
-		a--;
+	switch(a) {
+	case 1:
+		a+=1;
+		break;
+	case 2:
+		a+=2;
+		
+	case 3:
+		a+=3;
+		
 	}
 	
 }
 
 **"D1(P|P)"**
+![样例1](https://github.com/Naplues/Static-Analysis/blob/master/out/test.svg)
